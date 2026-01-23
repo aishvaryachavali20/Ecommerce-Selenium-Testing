@@ -1,0 +1,6 @@
+2026-01-23 17:04:08 INFO  BaseTest - ===== Test setup started =====
+2026-01-23 17:04:08 INFO  BaseTest - Config file loaded
+2026-01-23 17:04:16 INFO  BaseTest - Browser initialized
+2026-01-23 17:04:18 INFO  BaseTest - Navigated to URL: https://www.saucedemo.com
+2026-01-23 17:04:19 INFO  BaseTest - ===== Test teardown started =====
+2026-01-23 17:04:19 INFO  BaseTest - Browser closed successfully
